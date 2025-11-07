@@ -1,0 +1,8 @@
+entrypoint = "main.sql"
+run = "sqlite3 --init main.sql"
+
+[nix]
+channel = "stable-24_05"
+
+[agent]
+expertMode = true
