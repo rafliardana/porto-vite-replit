@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0 --port 5000",
     "build": "vite build",
+    "build:github": "GITHUB_PAGES=true vite build",
     "preview": "vite preview"
   },
   "keywords": [],
